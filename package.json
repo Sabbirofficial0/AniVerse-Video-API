@@ -1,0 +1,21 @@
+{
+  "name": "aniverse-video-api",
+  "version": "1.0.0",
+  "description": "AniVerse backend that forwards a video URL to the Hakunamatata H5 API and returns its JSON response unchanged.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "ipaddr.js": "^2.2.0"
+  },
+  "license": "MIT"
+}
